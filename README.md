@@ -1,5 +1,4 @@
-## Scripts used to date for stickleback analyses
-This repository is still in development as the analyses continue.
+## Scripts used for analyses of threespine stickleback in Nova Scotia
 
 **scripts/**
 
